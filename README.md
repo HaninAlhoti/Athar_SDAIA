@@ -6,7 +6,7 @@ Dec 2026
 ## Project Overview
 **Problem.** Tracing what a change request affects is slow when done by hand, and indirect effects are easy to miss.
 
-**Users.** Application analysts and project managers.
+**Users.** Business Analysts and Project Managers.
 
 **Why agents.** The work splits into planning, searching, estimating and checking. A separate reviewer can challenge the first answer.
 
