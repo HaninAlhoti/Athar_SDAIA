@@ -1,0 +1,7 @@
+logs/
+__pycache__/
+.pytest_cache/
+.env
+.venv/
+.vscode/
+.DS_Store

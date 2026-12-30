@@ -1,0 +1,114 @@
+[
+ [
+  "Allow customers to cancel an order after it has shipped",
+  [
+   "Orders",
+   "Shipping",
+   "Payments",
+   "Refunds",
+   "Inventory",
+   "Notifications"
+  ]
+ ],
+ [
+  "Let customers pay in installments",
+  [
+   "Payments",
+   "Refunds",
+   "Reporting"
+  ]
+ ],
+ [
+  "Add STC Pay as a new payment method",
+  [
+   "Payments",
+   "Reporting"
+  ]
+ ],
+ [
+  "Refund money to a store wallet instead of the card",
+  [
+   "Refunds",
+   "Payments",
+   "Accounts"
+  ]
+ ],
+ [
+  "Let customers change the delivery address after the order is packed",
+  [
+   "Orders",
+   "Shipping"
+  ]
+ ],
+ [
+  "Add a second courier company for parcels",
+  [
+   "Shipping",
+   "Notifications"
+  ]
+ ],
+ [
+  "Calculate shipping fees by city and weight differently",
+  [
+   "Shipping",
+   "Cart"
+  ]
+ ],
+ [
+  "Allow two discount coupons on one order",
+  [
+   "Promotions",
+   "Cart",
+   "Payments"
+  ]
+ ],
+ [
+  "Sign in with email as well as phone number",
+  [
+   "Accounts",
+   "Notifications"
+  ]
+ ],
+ [
+  "Let customers filter products by rating in search",
+  [
+   "Catalog"
+  ]
+ ],
+ [
+  "Send WhatsApp messages when order status changes",
+  [
+   "Notifications",
+   "Orders"
+  ]
+ ],
+ [
+  "Alert customers when a product is back in stock",
+  [
+   "Inventory",
+   "Catalog",
+   "Notifications"
+  ]
+ ],
+ [
+  "Let guests checkout without signing in",
+  [
+   "Cart",
+   "Accounts",
+   "Orders",
+   "Payments"
+  ]
+ ],
+ [
+  "Raise the refund amount that needs finance approval",
+  [
+   "Refunds"
+  ]
+ ],
+ [
+  "Add returns to the daily sales report",
+  [
+   "Reporting"
+  ]
+ ]
+]
