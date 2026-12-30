@@ -1,6 +1,7 @@
 # Athar (أثر): Change Request Impact Analyst
-
 Capstone project, Advanced Agentic AI Systems Engineering.
+Prepared By: Eng. Hanin Alhoti
+Dec 2026
 
 ## Project Overview
 **Problem.** Tracing what a change request affects is slow when done by hand, and indirect effects are easy to miss.
@@ -89,4 +90,7 @@ For OpenRouter use `OPENROUTER_API_KEY` in the same way. Default models: `gemini
 - The role choice demonstrates access control and is not a login.
 
 ## Future Improvements
-Login, and connection to Jira or Azure DevOps.
+Embedding-based retrieval, a login, and connection to Jira or Azure DevOps.
+
+## SDAIA Academy GitHub Repository Link
+https://github.com/SDAIAAcademy
