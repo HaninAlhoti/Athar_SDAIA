@@ -38,7 +38,6 @@ Every agent reasons with a language model. Code retrieves the facts and checks t
 The workflow is a LangGraph `StateGraph` with five nodes (guardrails and the four agents). Conditional edges stop unsafe or unclear requests and send the analysis back to the Impact Analyst once if the Reviewer finds a problem. Human approval happens after the graph ends.
 
 ## Interface
-Sample
 ![Interface](docs/ui.png)
 
 ## Agents and Their Roles
