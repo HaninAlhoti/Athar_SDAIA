@@ -1,7 +1,7 @@
 # Athar (أثر): Change Request Impact Analyst
 Capstone project, Advanced Agentic AI Systems Engineering.
-Prepared By: Eng. Hanin Alhoti
-Dec 2026
+- Prepared By: Eng. Hanin Alhoti
+- Dec 2026
 
 ## Project Overview
 **Problem.** Tracing what a change request affects is slow when done by hand, and indirect effects are easy to miss.
